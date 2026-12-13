@@ -123,12 +123,12 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
     // Counter elements
     const counter = document.createElement('div');
     counter.className = 'demo-counter';
-    counter.innerHTML = '<span class="dc-kept">0 kept</span><span class="dc-skipped">0 skipped</span>';
+    counter.innerHTML = '<span class="dc-kept">0 behalten</span><span class="dc-skipped">0 ignoriert</span>';
     container.parentElement.insertBefore(counter, container.nextSibling);
 
     function updateCounter() {
-        counter.querySelector('.dc-kept').textContent    = kept    + ' kept';
-        counter.querySelector('.dc-skipped').textContent = skipped + ' skipped';
+        counter.querySelector('.dc-kept').textContent    = kept    + ' behalten';
+        counter.querySelector('.dc-skipped').textContent = skipped + ' ignoriert';
     }
 
     function makeCard(data, colorIndex) {
@@ -144,8 +144,8 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
                 <span class="dc-lang-badge dc-lang-badge--dark">${data.dlang}</span>
                 <span class="dc-translation">${data.translation}</span>
             </div>
-            <span class="dc-stamp dc-stamp--keep">KEEP \u2713</span>
-            <span class="dc-stamp dc-stamp--skip">SKIP \u2715</span>
+            <span class="dc-stamp dc-stamp--keep">BEHALTEN \u2713</span>
+            <span class="dc-stamp dc-stamp--skip">IGNORIEREN \u2715</span>
         `;
         return el;
     }
