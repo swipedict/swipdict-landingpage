@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SwipeDict – Rumänisch lernen für Deutschsprachige | Wörterbuch Deutsch–Rumänisch mit Aussprache</title>
-    <meta name="description" content="Rumänisch-Vokabeln lernen mit einer Wischgeste: über 2.500 Wörter und Wendungen Deutsch–Rumänisch, mit Aussprache, Beispielsätzen und Wortherkunft. Kostenlos, ohne Anmeldung, offline nutzbar.">
+    <meta name="description" content="Rumänisch-Vokabeln lernen per Wischgeste oder unterwegs mit dem Joystick: über 2.500 Wörter Deutsch–Rumänisch mit Aussprache, Beispielsätzen und Wortherkunft. Kostenlos, ohne Anmeldung.">
     <link rel="canonical" href="https://swipedict.com/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://swipedict.com/">
@@ -33,6 +33,7 @@
             SwipeDict
         </a>
         <div class="nav-links" id="main-nav">
+            <a href="#gamepad" class="nav-link">Mit Joystick</a>
             <a href="#how-it-works" class="nav-link">So funktioniert&rsquo;s</a>
             <a href="#features" class="nav-link">Funktionen</a>
             <a href="https://app.swipedict.com" class="nav-cta">App öffnen</a>
@@ -42,6 +43,7 @@
         </button>
     </nav>
     <div id="mobile-menu" class="mobile-menu hidden">
+        <a href="#gamepad" class="mobile-link">Mit Joystick</a>
         <a href="#how-it-works" class="mobile-link">So funktioniert&rsquo;s</a>
         <a href="#features" class="mobile-link">Funktionen</a>
         <a href="https://app.swipedict.com" class="mobile-cta">App öffnen</a>
@@ -68,6 +70,10 @@
             Wort schon bekannt? Wegwischen. Neues Wort? Behalten und wiederholen.<br>
             Mit Aussprache, Beispielsätzen und Wortherkunft &ndash; auch offline.
         </p>
+        <a href="#gamepad" class="hero-feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5.5"/><path d="M8 10.5v4M6 12.5h4M15 14h.01M17.5 11.5h.01"/></svg>
+            <span><strong>Neu: Lernen mit dem Joystick</strong><br>Handy in der Tasche, Vokabeln im Ohr.</span>
+        </a>
         <div class="hero-actions">
             <a href="https://app.swipedict.com" class="btn-primary">Jetzt loslegen</a>
             <a href="#how-it-works" class="btn-ghost">So funktioniert&rsquo;s</a>
@@ -91,6 +97,48 @@
             <div class="pcard-swipe-hint">
                 <span class="hint-left">&#10005; ignorieren</span>
                 <span class="hint-right">behalten &#10003;</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GAMEPAD SPOTLIGHT -->
+<section id="gamepad" class="section-pad">
+    <div class="container">
+        <div class="etym-grid">
+            <div class="reveal">
+                <span class="section-eyebrow section-eyebrow--light">Mit Joystick</span>
+                <h2 class="section-title section-title--light">Vokabeln lernen,<br>ohne aufs Handy zu schauen.</h2>
+                <p class="etym-desc">
+                    Verbinde ein kleines Bluetooth-Gamepad, steck das Handy in die Tasche und geh los. SwipeDict fragt dich ab, du antwortest im Kopf und bewertest per Knopfdruck.
+                </p>
+                <ul class="etym-bullets">
+                    <li>Frage und Antwort werden vorgelesen</li>
+                    <li>Taschenmodus: schwarzer Bildschirm, Berührungen gesperrt</li>
+                    <li>Danach hörst du die Wörter noch einmal mit Beispielsätzen</li>
+                    <li>Auch Wortlisten und Quiz lassen sich mit dem Gamepad bedienen</li>
+                </ul>
+                <p class="pad-note">Für gängige Bluetooth-Gamepads, ohne Zusatz-App. Erprobt mit dem 8BitDo Micro, das in jede Hosentasche passt.</p>
+            </div>
+            <div class="etym-card-wrap reveal-right">
+                <div class="etym-mock-card pad-card">
+                    <svg class="pad-drawing" viewBox="0 0 360 190" role="img" aria-label="Kleines Gamepad mit Steuerkreuz und den vier Tasten X, Y, A und B">
+                        <path class="pad-shoulder" d="M62 40q4-20 26-20h40q10 0 10 14v14H60zM298 40q-4-20-26-20h-40q-10 0-10 14v14h78z"/>
+                        <rect class="pad-body" x="20" y="36" width="320" height="136" rx="60"/>
+                        <path class="pad-part" d="M86 72h28v18h18v28h-18v18H86v-18H68V90h18z"/>
+                        <g class="pad-part"><rect x="148" y="99" width="20" height="10" rx="5"/><rect x="178" y="99" width="20" height="10" rx="5"/></g>
+                        <g class="pad-letters">
+                            <circle cx="262" cy="72" r="16"/><circle cx="230" cy="104" r="16"/><circle cx="294" cy="104" r="16"/><circle cx="262" cy="136" r="16"/>
+                            <text x="262" y="77">X</text><text x="230" y="109">Y</text><text x="294" y="109">A</text><text x="262" y="141">B</text>
+                        </g>
+                    </svg>
+                    <ol class="pad-steps">
+                        <li><span>Du hörst</span><strong lang="de">Abendessen</strong></li>
+                        <li><span>Du überlegst und drückst</span><kbd>A</kbd></li>
+                        <li><span>Du hörst</span><strong lang="ro">cin&#259;</strong></li>
+                        <li><span>Du bewertest</span><span class="pad-ratings"><span><kbd>Y</kbd> Nochmal</span><span><kbd>X</kbd> Schwer</span><span><kbd>B</kbd> Gut</span><span><kbd>A</kbd> Leicht</span></span></li>
+                    </ol>
+                </div>
             </div>
         </div>
     </div>

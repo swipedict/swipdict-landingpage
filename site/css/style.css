@@ -480,6 +480,50 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 }
 .cookie-btn:hover { background: var(--primary-h); }
 
+/* GAMEPAD SPOTLIGHT (grid, text and card shared with the etymology spotlight) */
+.hero-feature {
+    display: inline-flex; align-items: center; gap: 14px; text-align: left;
+    padding: 12px 18px 12px 14px; margin-bottom: 28px; border-radius: var(--radius);
+    background: rgba(99,102,241,.12); border: 1px solid rgba(129,140,248,.35);
+    font-size: .9rem; line-height: 1.45; color: #b9b9d3;
+    transition: background .2s, border-color .2s;
+}
+.hero-feature:hover { background: rgba(99,102,241,.2); border-color: var(--primary-h); }
+.hero-feature strong { color: #fff; }
+.hero-feature svg { width: 34px; height: 34px; flex-shrink: 0; color: var(--primary-h); }
+.section-pad {
+    background: linear-gradient(180deg, #0f0f33 0%, #0a0a20 100%);
+    padding: 100px 0; border-top: 1px solid var(--border);
+}
+.section-pad .etym-desc, .section-pad .etym-bullets li { color: #a9a9c6; }
+.section-pad .etym-bullets li::before { background: var(--primary-h); }
+.pad-note { margin-top: 24px; max-width: 420px; font-size: .82rem; color: var(--text-muted); }
+.etym-mock-card.pad-card { border-color: rgba(129,140,248,.3); box-shadow: 0 0 0 1px rgba(99,102,241,.1), 0 24px 60px rgba(0,0,0,.5); }
+.pad-drawing { width: 100%; padding: 22px 24px 6px; }
+.pad-shoulder { fill: #3b3b78; }
+.pad-body { fill: #22224e; stroke: rgba(129,140,248,.55); stroke-width: 2; }
+.pad-part { fill: #4b4b8f; }
+.pad-letters circle { fill: var(--primary); }
+.pad-letters text { fill: #fff; font: 700 15px var(--font); text-anchor: middle; }
+.pad-steps { list-style: none; counter-reset: step; padding: 10px 24px 24px; }
+.pad-steps li {
+    counter-increment: step; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px;
+    padding: 11px 0; border-top: 1px solid rgba(255,255,255,.07); font-size: .9rem; color: #a9a9c6;
+}
+.pad-steps li:first-child { border-top: none; }
+.pad-steps li::before {
+    content: counter(step); width: 22px; height: 22px; border-radius: 50%; flex-shrink: 0;
+    display: grid; place-items: center; font-size: .72rem; font-weight: 700;
+    background: rgba(99,102,241,.25); color: #c7c9ff;
+}
+.pad-steps strong { color: #fff; font-size: 1.05rem; }
+.pad-steps kbd {
+    display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%;
+    background: var(--primary); color: #fff; font: 700 .72rem var(--font);
+}
+.pad-ratings { display: grid; grid-template-columns: repeat(2, max-content); gap: 8px 28px; padding: 4px 0 0 32px; width: 100%; font-size: .82rem; }
+.pad-ratings > span { display: inline-flex; align-items: center; gap: 6px; }
+
 /* ETYMOLOGY SPOTLIGHT */
 .section-etym {
     background: #0a0a20;
@@ -648,7 +692,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     .hero-sub         { margin-left: auto; margin-right: auto; }
     .hero-actions     { justify-content: center; }
     .hero-visual      { display: none; }
-    .section-light, .section-dark { padding: 72px 0; }
+    .section-light, .section-dark, .section-pad { padding: 72px 0; }
 }
 @media (max-width: 640px) {
     .nav-links        { display: none; }
