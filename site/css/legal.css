@@ -1,0 +1,13 @@
+/* Privacy and imprint: plain text on white, with the fonts of style.css. */
+body { background: #f3f4f6; color: #374151; font-size: 1rem; line-height: 1.65; }
+main { max-width: 48rem; margin: 2.5rem auto; padding: 2.5rem; background: #fff; border-radius: 12px; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+@media (max-width: 640px) { main { margin: 0; padding: 1.5rem; border-radius: 0; box-shadow: none; } }
+h1 { font-size: 1.75rem; line-height: 1.25; color: #1f2937; margin: 1.25rem 0; padding-bottom: .75rem; border-bottom: 1px solid #e5e7eb; }
+h2 { font-size: 1.2rem; color: #1f2937; margin: 1.75rem 0 .4rem; }
+p { margin: .6rem 0; }
+ul { margin: .6rem 0; padding-left: 1.4rem; }
+li { margin: .25rem 0; }
+main a { color: #2563eb; text-decoration: underline; }
+.date { font-size: .875rem; font-style: italic; color: #6b7280; }
+.contact { display: inline-block; height: 1.45em; width: auto; vertical-align: -.4em; }
+hr { border: 0; border-top: 1px solid #e5e7eb; margin: 3rem 0 0; }
